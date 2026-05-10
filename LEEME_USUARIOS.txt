@@ -1,0 +1,23 @@
+Reel Evaluator
+==============
+
+Como usarlo:
+
+1. Descomprime el ZIP.
+2. Abre la carpeta ReelEvaluator.
+3. Haz doble click en ReelEvaluator.exe.
+4. Se abrira el navegador con la herramienta.
+5. Pega tu OPENAI_API_KEY en la barra lateral.
+6. Sube un video .mp4 o pega un guion.
+
+No necesitas instalar Python, Tesseract OCR, ffmpeg ni librerias Python.
+
+Notas:
+
+- La API key es tuya y se usa localmente desde tu ordenador.
+- La herramienta no incluye ninguna API key.
+- El analisis GPT consume creditos de tu cuenta de OpenAI.
+- El primer analisis de video puede tardar, sobre todo si el ordenador es lento.
+- Si Windows muestra un aviso de seguridad, pulsa "Mas informacion" y "Ejecutar de todas formas".
+- Para cerrar la app, cierra la ventana de terminal si aparece o termina el proceso ReelEvaluator.
+

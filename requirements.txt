@@ -1,0 +1,7 @@
+numpy>=1.26
+opencv-python>=4.8
+openai>=1.99
+openai-whisper>=20231117
+pillow>=10.0
+pytesseract>=0.3.10
+streamlit>=1.35
